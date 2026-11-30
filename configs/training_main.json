@@ -1,0 +1,27 @@
+{
+  "args": {
+    "resume": null,
+    "train_clips": 0,
+    "val_clips": 0,
+    "test_clips": 0,
+    "epochs": 20,
+    "batch_size": 8,
+    "head_learning_rate": 0.0001,
+    "backbone_learning_rate": 1e-05,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "window_sec": 2.0,
+    "num_frames": 16,
+    "image_size": 224,
+    "num_workers": 8,
+    "finetune_mode": "layer4",
+    "train_window_mode": "fixed",
+    "no_balanced_sampler": false
+  },
+  "best_epoch": 15,
+  "class_names": [
+    "debris_flow",
+    "flood",
+    "normal"
+  ]
+}

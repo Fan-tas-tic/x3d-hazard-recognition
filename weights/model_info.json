@@ -1,0 +1,24 @@
+[
+  {
+    "filename": "x3d_s_main.pth",
+    "epoch": 15,
+    "sha256": "92d3fdaf99016d7c9325f6441d79d617b839f14f8094b7cab64e127a53cbd3e2",
+    "bytes": 12243711,
+    "tensor_keys": 568,
+    "usage": "multi-source model",
+    "license": "CC-BY-NC-4.0",
+    "license_file": "LICENSE",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+    "filename": "x3d_s_jiangjia_ravine.pth",
+    "epoch": 7,
+    "sha256": "786d1bfd62900c4edaff95ce459262283ffe1efd4d73c2981c30031feefa5140",
+    "bytes": 12247765,
+    "tensor_keys": 568,
+    "usage": "Jiangjia Ravine site-adapted model",
+    "license": "CC-BY-NC-4.0",
+    "license_file": "LICENSE",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  }
+]

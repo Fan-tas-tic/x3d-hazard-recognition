@@ -1,0 +1,29 @@
+{
+  "window_sec": 2.0,
+  "stride_sec": 1.0,
+  "num_frames": 16,
+  "image_size": 224,
+  "class_names": [
+    "debris_flow",
+    "flood",
+    "normal"
+  ],
+  "rgb_mean": [
+    114.75,
+    114.75,
+    114.75
+  ],
+  "rgb_std": [
+    57.38,
+    57.38,
+    57.38
+  ],
+  "alpha": 0.4,
+  "threshold": 0.5,
+  "initialization": "first window probability vector",
+  "window_time": "window end",
+  "partial_tail_window": "discard",
+  "normal_rule": "smoothed debris_flow + flood < threshold",
+  "hazard_label_rule": "argmax between smoothed debris_flow and flood; ties to debris_flow",
+  "purpose": "Reference settings; infer.py CLI defaults implement these values."
+}

@@ -1,0 +1,117 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 32,
+    "sha256": "2e47cbe684590d88074b1a6c6ede38aeedd58de57db03d521c2199b6f446a780"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 73,
+    "sha256": "bad713e6b5720d998366cf7f41831b457cb046071c9e10800549a9cac837eed9"
+  },
+  {
+    "path": "CITATION.cff",
+    "bytes": 1148,
+    "sha256": "711bf62cc6abb990b64a84057f7879c832652efd82d60aafef0d696e593a1cb3"
+  },
+  {
+    "path": "configs/inference.json",
+    "bytes": 657,
+    "sha256": "0896a2947df207089ac5a16f973ce168fb5b63afb1f7bd1e549a2b38395ac372"
+  },
+  {
+    "path": "configs/training_jiangjia_ravine.json",
+    "bytes": 1023,
+    "sha256": "9d42d54e172fd0e7ab6367eacbacee6643b01025da9a5c2d5a463cf725795132"
+  },
+  {
+    "path": "configs/training_main.json",
+    "bytes": 534,
+    "sha256": "bd02609ecb57a81d5c1628d0231b41b8d680754b34227b4a34a7fb7f05a6ec27"
+  },
+  {
+    "path": "data/templates/video_list_template.csv",
+    "bytes": 46,
+    "sha256": "5b41b5d6edd27eb1394e3956d527a7f6a859d336f143dcbd4591b6ca36d91b1a"
+  },
+  {
+    "path": "data/video_cases/video_case_metadata.csv",
+    "bytes": 3939,
+    "sha256": "9f32f8526f9b3e7ce77cea8a3b01e52e3025a3e603b429480fda49fcf6f2bd6d"
+  },
+  {
+    "path": "data/video_cases/VIDEO_CASES.md",
+    "bytes": 4085,
+    "sha256": "13d988cef0f96a49b6f61502117f5c025a88b547d449d5d27f79de224fda4a8a"
+  },
+  {
+    "path": "README.md",
+    "bytes": 8730,
+    "sha256": "4db002b7ef476c65f905026292ce25cb0723e65ffd78c928e612fb1d459182f9"
+  },
+  {
+    "path": "README_zh.md",
+    "bytes": 8349,
+    "sha256": "39ae58e24e03b104bd8c11f3d3d94ed6392eb22e662a973a3dc16629be44b476"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 108,
+    "sha256": "dfe03e2fc77f0825efbae9c3a4aca9840c0b48acf2f55f5bb14e07fba0664448"
+  },
+  {
+    "path": "scripts/check_dataloader.py",
+    "bytes": 5943,
+    "sha256": "059a1fe6e78655d5873a445b16102571a993f19670126fed60da5a8b9a360573"
+  },
+  {
+    "path": "scripts/common.py",
+    "bytes": 3284,
+    "sha256": "7cb77eb4da11697210c1fc0a55ea8f88b3ca96eb8bf69677f31bc0b6809253c1"
+  },
+  {
+    "path": "scripts/evaluate.py",
+    "bytes": 1505,
+    "sha256": "a9f916086cb460340ddb3e3059506277e6aea921dcac1a65cace6385d082ee4a"
+  },
+  {
+    "path": "scripts/infer.py",
+    "bytes": 3859,
+    "sha256": "7d6cb1f64aa69b4ad721e614aa50262773d35ada5bef9773012604bfd06aa831"
+  },
+  {
+    "path": "scripts/LICENSE",
+    "bytes": 4563,
+    "sha256": "ffcca38841adb694b6f380647e15f17c446a4d1656fed51a1e2041d064c94cc8"
+  },
+  {
+    "path": "scripts/model.py",
+    "bytes": 1521,
+    "sha256": "60ba0b45809697e75154d344f8fceb6ba5f03a1aee3119d01e182e3b9ff4212b"
+  },
+  {
+    "path": "scripts/train_x3d_s.py",
+    "bytes": 19907,
+    "sha256": "7cf9aa4ed69eff8548a8f6a7c9caf3ff7031c41d3f5b9b02276677d3c4cfd15d"
+  },
+  {
+    "path": "weights/LICENSE",
+    "bytes": 20207,
+    "sha256": "bdd0762aaf768c7194d489ee0bbb7d19bfb47d60614b303cae2ab3aec8b317b7"
+  },
+  {
+    "path": "weights/model_info.json",
+    "bytes": 739,
+    "sha256": "c2db1e33856f51cc5e3597fc7a3eb130343b78074ff5ca6e0f59c10446adb72b"
+  },
+  {
+    "path": "weights/x3d_s_jiangjia_ravine.pth",
+    "bytes": 12247765,
+    "sha256": "786d1bfd62900c4edaff95ce459262283ffe1efd4d73c2981c30031feefa5140"
+  },
+  {
+    "path": "weights/x3d_s_main.pth",
+    "bytes": 12243711,
+    "sha256": "92d3fdaf99016d7c9325f6441d79d617b839f14f8094b7cab64e127a53cbd3e2"
+  }
+]

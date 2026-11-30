@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use the study materials, please cite the accompanying manuscript below."
+title: "X3D-S recognition of debris flows and flash floods"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Hou
+    given-names: Heyi
+  - family-names: Tie
+    given-names: Yongbo
+  - family-names: Li
+    given-names: Yajun
+  - family-names: Dong
+    given-names: Lei
+  - family-names: Zhang
+    given-names: Xianzheng
+  - family-names: Gao
+    given-names: Yunjian
+  - family-names: Yang
+    given-names: Chang
+  - family-names: Shi
+    given-names: Anwen
+preferred-citation:
+  type: article
+  status: submitted
+  title: "Recognition of debris flows and flash floods in multi-source videos for rapid hazard monitoring"
+  authors:
+    - family-names: Hou
+      given-names: Heyi
+    - family-names: Tie
+      given-names: Yongbo
+    - family-names: Li
+      given-names: Yajun
+    - family-names: Dong
+      given-names: Lei
+    - family-names: Zhang
+      given-names: Xianzheng
+    - family-names: Gao
+      given-names: Yunjian
+    - family-names: Yang
+      given-names: Chang
+    - family-names: Shi
+      given-names: Anwen
